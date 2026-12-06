@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">液态玻璃遮罩</string>
+    <string name="tile_label">液态遮罩</string>
+    <string name="notif_channel_name">悬浮遮罩运行状态</string>
+    <string name="notif_title">液态玻璃遮罩运行中</string>
+    <string name="notif_text">点击操作栏可一键切换透视、打开调色板或退出</string>
+</resources>

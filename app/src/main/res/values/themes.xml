@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AndroidGlassMask" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#0F172A</item>
+        <item name="android:navigationBarColor">#0F172A</item>
+        <item name="colorPrimary">#38BDF8</item>
+        <item name="colorOnPrimary">#082F49</item>
+    </style>
+</resources>
